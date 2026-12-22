@@ -52,3 +52,16 @@ SKILL.md 按宿主能力分两档交付（详见 `SKILL.md` 的 `Delivery` 一�
 - 豆包：HTML artifact 的围栏识别与外部脚本 CSP 放行、脚本执行与 sandbox 行为；SKILL.md 字段校验与 references 读取方式。
 - 其他应用参照 WorkBuddy、豆包的验证过程，确认是否正常运行。
 
+## 版权与开源协议
+
+- 本项目以 [Apache License 2.0](LICENSE) 开源，完整条款见根目录 `LICENSE` 文件。
+- Copyright (c) 2026 zhjian (zhjian@sjtu.edu.cn)。
+- 第三方运行时依赖（仅通过 CDN 外链引用，未随本仓库分发）：
+  - three.js — MIT License，Copyright © 2010-2026 three.js authors。
+  - Chart.js — MIT License，Copyright © 2014-2026 Chart.js Contributors。
+  - 引用或分发生成内容时，请保留上述依赖的版权与协议声明，并遵守其各自条款。
+- 贡献：欢迎通过 Issue / Pull Request 提交问题与改进；提交即表示同意以 Apache-2.0 协议贡献你的修改。
+
+## 免责声明
+
+本项目按「现状」提供，不附带任何明示或默示的担保，包括但不限于适销性、特定用途适用性及非侵权保证。因使用或无法使用本项目（包括其生成的 HTML 产物及外链 CDN 脚本）所产生的任何直接或间接损失，版权方与贡献者均不承担责任。使用前请自行评估宿主环境的安全策略、外链可达性与内容合规性。
